@@ -84,8 +84,8 @@ video.city{background:transparent}
 .hero h1 .dim{color:var(--ink3);font-size:25px}
 
 /* app cards */
-.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 auto;max-width:980px}
-.apps-eye{margin:56px 0 0;font-size:14px;color:var(--ink3)}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px auto 0;max-width:980px}
+.apps-head{margin:56px 0 0;font-size:22px;font-weight:400;letter-spacing:-.02em;text-wrap:balance}
 .app{position:relative;display:flex;flex-direction:column;gap:12px;min-width:0;padding:26px 24px 24px;border-radius:28px;background:var(--card);
   border:1px solid var(--line);text-decoration:none;text-align:left;color:var(--ink);
   transition:transform 200ms var(--ease-out),border-color .2s ease}
@@ -103,8 +103,7 @@ video.city{background:transparent}
 .prog-fill.go{transform:scaleX(.55);transition:transform 1.1s var(--ease-out)}
 
 /* SaaS row: the same card, two across, kept at the app-card width */
-.saas-head{margin:56px 0 0;font-size:22px;font-weight:400;letter-spacing:-.02em}
-.apps.saas{grid-template-columns:repeat(2,minmax(0,1fr));max-width:648px;margin-top:16px}
+.apps.saas{grid-template-columns:repeat(2,minmax(0,1fr));max-width:648px}
 .apps.saas .tt{flex-direction:column;align-items:flex-start;gap:6px}
 
 /* built-in-public row */
@@ -128,7 +127,7 @@ video.city{background:transparent}
 /* studio */
 .studio .lead{max-width:560px;margin:18px 0 8px}
 .studio .links{display:flex;gap:24px;align-items:center;margin:18px 0 0}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:56px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
 .stat .v{font-size:clamp(34px,3.4vw,52px);font-weight:300;letter-spacing:-.04em;line-height:1.1}
 .stat .l{font-size:14px;color:var(--ink3);margin-top:6px}
 
@@ -273,7 +272,7 @@ video.city{background:transparent}
     <p class="va-wm rv" style="--i:0">Just Build</p>
     <h1 class="rv" style="--i:1">Delightful apps and AI systems, built end to end.<br><span class="dim">An independent builder from Chicago, since 2025.</span></h1>
 
-    <p class="apps-eye rv" style="--i:2">Mac and iPhone productivity apps</p>
+    <h2 class="apps-head rv" style="--i:2">Mac and iPhone productivity apps</h2>
     <div class="apps" id="apps">
       <a class="app rv" style="--i:3" href="https://plantodo.co" target="_blank" rel="noopener">
         <img class="ic" src="assets/plantodo-logo.png" alt="Plan Todo">
@@ -292,7 +291,7 @@ video.city{background:transparent}
       </a>
     </div>
 
-    <h2 class="saas-head rv" style="--i:6">SaaS</h2>
+    <h2 class="apps-head rv" style="--i:6">SaaS</h2>
     <div class="apps saas">
       <a class="app rv" style="--i:7" href="https://rohithperumandla.me/vector-referral/" target="_blank" rel="noopener">
         <img class="ic" src="assets/vectorreferral-logo.jpeg" alt="Vector Referral">
@@ -333,7 +332,6 @@ video.city{background:transparent}
       <div class="stat rv" style="--i:1"><div class="v">5+ yrs</div><div class="l">AI and ML engineering</div></div>
       <div class="stat rv" style="--i:2"><div class="v">3</div><div class="l">native apps in flight</div></div>
       <div class="stat rv" style="--i:3"><div class="v">2</div><div class="l">SaaS products</div></div>
-      <div class="stat rv" style="--i:4"><div class="v">2</div><div class="l">publications</div></div>
     </div>
 
     <ol class="tl" id="about">
@@ -349,7 +347,6 @@ video.city{background:transparent}
     <h2 class="rv" style="--i:1">A few rules I build by.</h2>
     <div class="pills rv" style="--i:2">
       <a class="press-link" href="#"><span class="v">4.0</span> MS Data Science · DePaul</a>
-      <a class="press-link" href="#"><span class="v">2</span> publications</a>
       <a class="press-link" href="#"><span class="v">5+ yrs</span> AI engineering</a>
     </div>
 
