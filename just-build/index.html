@@ -102,6 +102,11 @@ video.city{background:transparent}
 .prog-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#a78bfa,#7c3aed);transform:scaleX(0);transform-origin:left}
 .prog-fill.go{transform:scaleX(.55);transition:transform 1.1s var(--ease-out)}
 
+/* SaaS row: the same card, two across, kept at the app-card width */
+.saas-head{margin:56px 0 0;font-size:22px;font-weight:400;letter-spacing:-.02em}
+.apps.saas{grid-template-columns:repeat(2,minmax(0,1fr));max-width:648px;margin-top:16px}
+.apps.saas .tt{flex-direction:column;align-items:flex-start;gap:6px}
+
 /* built-in-public row */
 .rate{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:118px;flex-wrap:wrap;font-size:14px;color:var(--ink2);padding-bottom:96px}
 .avs{display:inline-flex}
@@ -123,7 +128,7 @@ video.city{background:transparent}
 /* studio */
 .studio .lead{max-width:560px;margin:18px 0 8px}
 .studio .links{display:flex;gap:24px;align-items:center;margin:18px 0 0}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:56px}
 .stat .v{font-size:clamp(34px,3.4vw,52px);font-weight:300;letter-spacing:-.04em;line-height:1.1}
 .stat .l{font-size:14px;color:var(--ink3);margin-top:6px}
 
@@ -213,12 +218,14 @@ video.city{background:transparent}
 /* ============ responsive ============ */
 @media(max-width:1100px){
   .apps{grid-template-columns:repeat(2,1fr)}
+  .apps.saas{max-width:980px}
   .stats{grid-template-columns:repeat(2,1fr);row-gap:40px}
   .tl li{grid-template-columns:1fr;gap:14px;padding:32px 0}
   .ft-top{flex-direction:column;gap:48px}
 }
 @media(max-width:640px){
   .apps{grid-template-columns:1fr}
+  .apps.saas{grid-template-columns:1fr}
   .nav{display:none}
   .mq{max-width:300px}
   .mq q{font-size:14.5px}
@@ -264,7 +271,7 @@ video.city{background:transparent}
   <section class="hero">
     <div class="hero-bg"><img class="city city-fallback" src="assets/clean-bg.jpg" alt=""><video class="city" muted loop playsinline autoplay preload="auto" poster="assets/clean-bg.jpg"><source src="assets/clean-bg.mp4" type="video/mp4"></video></div>
     <p class="va-wm rv" style="--i:0">Just Build</p>
-    <h1 class="rv" style="--i:1">Delightful apps and AI systems, built end to end.<br><span class="dim">An independent builder from Chicago, since 2022.</span></h1>
+    <h1 class="rv" style="--i:1">Delightful apps and AI systems, built end to end.<br><span class="dim">An independent builder from Chicago, since 2025.</span></h1>
 
     <p class="apps-eye rv" style="--i:2">Mac and iPhone productivity apps</p>
     <div class="apps" id="apps">
@@ -273,19 +280,33 @@ video.city{background:transparent}
         <span class="tt">Plan Todo <span class="tg os">iOS + macOS</span></span>
         <p class="tx">Plans, tasks, and streaks. The productivity app I wished existed, so I built it.</p>
       </a>
-      <a class="app rv" style="--i:4" href="https://github.com/Rohith1-p/freeflow" target="_blank" rel="noopener">
+      <a class="app rv" style="--i:4" href="https://rohithperumandla.me/freeflow/" target="_blank" rel="noopener">
         <img class="ic" src="assets/freeflow-icon.jpeg" alt="FreeFlow">
         <span class="tt">FreeFlow <span class="tg os">Open source</span></span>
         <p class="tx">Hold a key, speak, release. Local dictation for Mac that never leaves your machine.</p>
       </a>
-      <a class="app rv" style="--i:5" href="./dynamic/">
+      <a class="app rv" style="--i:5" href="./dynamic/" target="_blank" rel="noopener">
         <img class="ic" src="assets/dynamic-icon.png" alt="dynamic">
-        <span class="tt">dynamic <span class="tg pro">Coming soon</span></span>
+        <span class="tt">dynamic <span class="tg pro">Free beta</span></span>
         <p class="tx">A Dynamic Island for the Mac notch. Now playing, volume, and gestures at the top of your screen.</p>
       </a>
     </div>
 
-    <div class="rate rv" style="--i:6">
+    <h2 class="saas-head rv" style="--i:6">SaaS</h2>
+    <div class="apps saas">
+      <a class="app rv" style="--i:7" href="https://rohithperumandla.me/vector-referral/" target="_blank" rel="noopener">
+        <img class="ic" src="assets/vectorreferral-logo.jpeg" alt="Vector Referral">
+        <span class="tt">Vector Referral <span class="tg os">Worked with a Venture studio</span></span>
+        <p class="tx">Referral AI for dental practices: an LLM drafts each report and a human signs every one. Read the case study.</p>
+      </a>
+      <a class="app rv" style="--i:8" href="https://aftercareos.com" target="_blank" rel="noopener">
+        <img class="ic" src="assets/aftercareos-icon.png" alt="AftercareOS">
+        <span class="tt">AftercareOS <span class="tg os">Live</span></span>
+        <p class="tx">Timed, procedure-specific aftercare texts for med spas and aesthetic clinics. Stop 1-star reviews before they happen.</p>
+      </a>
+    </div>
+
+    <div class="rate rv" style="--i:9">
       <span class="avs">
         <img src="assets/plantodo-logo.png" alt="">
         <img src="assets/freeflow-icon.jpeg" alt="">
@@ -300,7 +321,7 @@ video.city{background:transparent}
   <!-- ============ studio ============ -->
   <section class="sec studio" id="studio">
     <p class="st-eye rv">The studio</p>
-    <h2 class="rv" style="--i:1">Built with obsession, since 2022.</h2>
+    <h2 class="rv" style="--i:1">Built with obsession, since 2025.</h2>
     <p class="tx lead rv" style="--i:2">Just Build is one engineer shipping end to end. Ideas, code, models, design, deploy. I build because I can't not. Every product here started as an itch that wouldn't go away.</p>
     <div class="links rv" style="--i:3">
       <a class="more" href="https://rohithperumandla.me" target="_blank" rel="noopener">My story →</a>
@@ -308,17 +329,17 @@ video.city{background:transparent}
     </div>
 
     <div class="stats">
-      <div class="stat rv"><div class="v">2022</div><div class="l">started shipping</div></div>
-      <div class="stat rv" style="--i:1"><div class="v">4 yrs</div><div class="l">AI and ML engineering</div></div>
+      <div class="stat rv"><div class="v">2025</div><div class="l">started shipping</div></div>
+      <div class="stat rv" style="--i:1"><div class="v">5+ yrs</div><div class="l">AI and ML engineering</div></div>
       <div class="stat rv" style="--i:2"><div class="v">3</div><div class="l">native apps in flight</div></div>
-      <div class="stat rv" style="--i:3"><div class="v">2</div><div class="l">publications</div></div>
+      <div class="stat rv" style="--i:3"><div class="v">2</div><div class="l">SaaS products</div></div>
+      <div class="stat rv" style="--i:4"><div class="v">2</div><div class="l">publications</div></div>
     </div>
 
     <ol class="tl" id="about">
-      <li class="rv"><div class="when">2022</div><div><b>Where it started</b><p class="tx">MS in Data Science at DePaul, 4.0. First LLM systems, first real users, first all-nighters.</p></div></li>
-      <li class="rv"><div class="when">2024</div><div><b>First SaaS</b><p class="tx">AftercareOS goes from an idea to a company. Twilio, Stripe, and a lot of learning.</p></div></li>
-      <li class="rv"><div class="when">2026</div><div><b>The app era</b><p class="tx">Plan Todo, FreeFlow, and dynamic. Three native apps for people who get things done.</p></div></li>
-      <li class="rv"><div class="when">Nov 2026</div><div><b>Just Build</b><p class="tx">One page for everything we build. This page. The next thing is already in progress.</p></div></li>
+      <li class="rv"><div class="when">Today</div><div><b>Just Build</b><p class="tx">One page for everything we build. This page. The next thing is already in progress.</p></div></li>
+      <li class="rv"><div class="when">2026</div><div><b>Apps and a first SaaS</b><p class="tx">Plan Todo, FreeFlow, and dynamic: three native apps for people who get things done. AftercareOS goes from an idea to a company, with Twilio, Stripe, and a lot of learning.</p></div></li>
+      <li class="rv"><div class="when">2025</div><div><b>Where it started</b><p class="tx">First product built end to end: Vector Referral, healthcare referral AI, from discovery to a live clinical pilot in four months.</p></div></li>
     </ol>
   </section>
 
@@ -329,7 +350,7 @@ video.city{background:transparent}
     <div class="pills rv" style="--i:2">
       <a class="press-link" href="#"><span class="v">4.0</span> MS Data Science · DePaul</a>
       <a class="press-link" href="#"><span class="v">2</span> publications</a>
-      <a class="press-link" href="#"><span class="v">4 yrs</span> AI engineering</a>
+      <a class="press-link" href="#"><span class="v">5+ yrs</span> AI engineering</a>
     </div>
 
     <div class="mrow rv" style="--i:3">
@@ -377,8 +398,8 @@ video.city{background:transparent}
       <a class="mail" href="mailto:hi@rohithperumandla.me">Say hello →</a>
     </div>
     <div class="ft-grid">
-      <div><h3>Apps</h3><ul><li><a href="https://plantodo.co" target="_blank" rel="noopener">Plan Todo</a></li><li><a href="https://github.com/Rohith1-p/freeflow" target="_blank" rel="noopener">FreeFlow</a></li><li><a href="./dynamic/">dynamic</a></li><li><a href="#">Daily Pill of AI</a></li></ul></div>
-      <div><h3>Explore</h3><ul><li><a href="https://rohithperumandla.me" target="_blank" rel="noopener">Portfolio</a></li><li><a href="https://github.com/Rohith1-p" target="_blank" rel="noopener">GitHub</a></li><li><a href="#">YouTube</a></li><li><a href="https://www.linkedin.com/in/rohithperumandla" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+      <div><h3>Apps</h3><ul><li><a href="https://plantodo.co" target="_blank" rel="noopener">Plan Todo</a></li><li><a href="https://rohithperumandla.me/freeflow/" target="_blank" rel="noopener">FreeFlow</a></li><li><a href="./dynamic/">dynamic</a></li><li><a href="https://rohithperumandla.me/vector-referral/" target="_blank" rel="noopener">Vector Referral</a></li><li><a href="https://aftercareos.com" target="_blank" rel="noopener">AftercareOS</a></li><li><a href="#">Daily Pill of AI</a></li></ul></div>
+      <div><h3>Explore</h3><ul><li><a href="https://rohithperumandla.me" target="_blank" rel="noopener">Portfolio</a></li><li><a href="https://github.com/Rohith1-p" target="_blank" rel="noopener">GitHub</a></li><li><a href="#">YouTube</a></li><li><a href="https://www.linkedin.com/in/perumandla-rohith/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
       <div><h3>Studio</h3><ul><li><a href="#about">About</a></li><li><a href="#about">The story</a></li><li><a href="#writing">How I work</a></li><li><a href="mailto:hi@rohithperumandla.me">Contact</a></li></ul></div>
       <div><h3>Legal</h3><ul><li><a href="#">Terms</a></li><li><a href="#">Privacy</a></li></ul></div>
     </div>
@@ -388,7 +409,7 @@ video.city{background:transparent}
     <span>© 2026 Rohith Perumandla · Built in Chicago</span>
     <span class="socials">
       <a href="https://github.com/Rohith1-p" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .31.2.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a>
-      <a href="https://www.linkedin.com/in/rohithperumandla" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.49 2.49 0 1 1 2.5 6a2.49 2.49 0 0 1 2.48-2.5ZM3 8.75h4V21H3ZM9.5 8.75h3.83v1.54h.05a4.2 4.2 0 0 1 3.78-2.07c4 0 4.75 2.63 4.75 6.06V21h-4v-6.09c0-1.45-.03-3.32-2-3.32s-2.32 1.57-2.32 3.21V21h-4Z"/></svg></a>
+      <a href="https://www.linkedin.com/in/perumandla-rohith/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.49 2.49 0 1 1 2.5 6a2.49 2.49 0 0 1 2.48-2.5ZM3 8.75h4V21H3ZM9.5 8.75h3.83v1.54h.05a4.2 4.2 0 0 1 3.78-2.07c4 0 4.75 2.63 4.75 6.06V21h-4v-6.09c0-1.45-.03-3.32-2-3.32s-2.32 1.57-2.32 3.21V21h-4Z"/></svg></a>
     </span>
   </div>
   <div class="ft-word" aria-hidden="true">just build</div>
